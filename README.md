@@ -1,0 +1,27 @@
+# Что не открывается?
+
+Инструкции по сервисам и ошибкам: https://kochurin.github.io/
+
+- [VPN для YouTube](https://kochurin.github.io/youtube-vpn/)
+- [VPN для Telegram](https://kochurin.github.io/telegram-vpn/)
+- [VPN для WhatsApp](https://kochurin.github.io/whatsapp-vpn/)
+- [VPN для Instagram](https://kochurin.github.io/instagram-vpn/)
+- [VPN для Discord](https://kochurin.github.io/discord-vpn/)
+- [VPN для ChatGPT](https://kochurin.github.io/chatgpt-vpn/)
+- [VPN для Roblox](https://kochurin.github.io/roblox-vpn/)
+- [VPN для Midjourney, Runway, ElevenLabs](https://kochurin.github.io/midjourney-runway-elevenlabs-vpn/)
+- [VPN для Brawl Stars](https://kochurin.github.io/brawlstars-vpn/)
+- [VPN для Claude](https://kochurin.github.io/claude-vpn/)
+- [VPN для Facebook](https://kochurin.github.io/facebook-vpn/)
+- [VPN для Gemini](https://kochurin.github.io/gemini-vpn/)
+- [VPN для Apple Music и YouTube Music](https://kochurin.github.io/music-vpn/)
+- [VPN для Notion, Figma, Canva](https://kochurin.github.io/notion-figma-canva-vpn/)
+- [VPN для Perplexity и Grok](https://kochurin.github.io/perplexity-grok-vpn/)
+- [VPN для Signal](https://kochurin.github.io/signal-vpn/)
+- [VPN для SoundCloud](https://kochurin.github.io/soundcloud-vpn/)
+- [VPN для Spotify](https://kochurin.github.io/spotify-vpn/)
+- [VPN для App Store и Google Play](https://kochurin.github.io/appstore-googleplay-vpn/)
+- [VPN для Netflix, Disney+, HBO Max](https://kochurin.github.io/streaming-vpn/)
+- [VPN для Twitch](https://kochurin.github.io/twitch-vpn/)
+- [VPN для Viber](https://kochurin.github.io/viber-vpn/)
+- [VPN для X (Twitter)](https://kochurin.github.io/x-twitter-vpn/)
