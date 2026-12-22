@@ -2,6 +2,7 @@
 
 Инструкции по сервисам и ошибкам: https://kochurin.github.io/
 
+- [VPN для белых списков](https://kochurin.github.io/belye-spiski-vpn/)
 - [VPN для YouTube](https://kochurin.github.io/youtube-vpn/)
 - [VPN для Telegram](https://kochurin.github.io/telegram-vpn/)
 - [VPN для WhatsApp](https://kochurin.github.io/whatsapp-vpn/)
@@ -18,6 +19,7 @@
 - [VPN для Notion, Figma, Canva](https://kochurin.github.io/notion-figma-canva-vpn/)
 - [VPN для Perplexity и Grok](https://kochurin.github.io/perplexity-grok-vpn/)
 - [VPN для Signal](https://kochurin.github.io/signal-vpn/)
+- [VPN для Miro, Trello, Slack](https://kochurin.github.io/miro-trello-slack-vpn/)
 - [VPN для SoundCloud](https://kochurin.github.io/soundcloud-vpn/)
 - [VPN для Spotify](https://kochurin.github.io/spotify-vpn/)
 - [VPN для App Store и Google Play](https://kochurin.github.io/appstore-googleplay-vpn/)
