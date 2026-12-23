@@ -37,6 +37,7 @@
 - [VPN для Notion, Figma, Canva](https://kochurin.github.io/notion-figma-canva-vpn/)
 - [VPN для ПК](https://kochurin.github.io/vpn-dlya-pk/)
 - [VPN для Perplexity и Grok](https://kochurin.github.io/perplexity-grok-vpn/)
+- [VPN для Prizrak-Box](https://kochurin.github.io/vpn-dlya-prizrak/)
 - [Пробный VPN](https://kochurin.github.io/probnyi-vpn/)
 - [VPN для роутера](https://kochurin.github.io/vpn-dlya-routera/)
 - [VPN для Shadowrocket](https://kochurin.github.io/vpn-dlya-shadowrocket/)
