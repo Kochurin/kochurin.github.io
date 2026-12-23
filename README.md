@@ -51,5 +51,6 @@
 - [VPN на 3 дня](https://kochurin.github.io/vpn-3-dnya/)
 - [VPN для Twitch](https://kochurin.github.io/twitch-vpn/)
 - [VPN для Viber](https://kochurin.github.io/viber-vpn/)
+- [VPN для vpn4tv](https://kochurin.github.io/vpn-dlya-vpn4tv/)
 - [VPN для Windows](https://kochurin.github.io/vpn-dlya-windows/)
 - [VPN для X (Twitter)](https://kochurin.github.io/x-twitter-vpn/)
