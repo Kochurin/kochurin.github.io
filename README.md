@@ -24,6 +24,7 @@
 - [VPN для игр](https://kochurin.github.io/vpn-dlya-igr/)
 - [VPN для Gemini](https://kochurin.github.io/gemini-vpn/)
 - [VPN для Happ](https://kochurin.github.io/vpn-dlya-happ/)
+- [VPN для INCY](https://kochurin.github.io/vpn-dlya-incy/)
 - [VPN для iPhone](https://kochurin.github.io/vpn-dlya-iphone/)
 - [VPN для LinkedIn](https://kochurin.github.io/linkedin-vpn/)
 - [VPN для Mac](https://kochurin.github.io/vpn-dlya-mac/)
