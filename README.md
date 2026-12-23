@@ -41,6 +41,7 @@
 - [VPN на пробу](https://kochurin.github.io/vpn-na-probu/)
 - [VPN не работает](https://kochurin.github.io/vpn-ne-rabotaet/)
 - [VPN для Notion, Figma, Canva](https://kochurin.github.io/notion-figma-canva-vpn/)
+- [Обход белых списков](https://kochurin.github.io/obhod-belyh-spiskov/)
 - [VPN для ПК](https://kochurin.github.io/vpn-dlya-pk/)
 - [VPN для Perplexity и Grok](https://kochurin.github.io/perplexity-grok-vpn/)
 - [VPN для Prizrak-Box](https://kochurin.github.io/vpn-dlya-prizrak/)
