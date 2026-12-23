@@ -27,6 +27,7 @@
 - [VPN для LinkedIn](https://kochurin.github.io/linkedin-vpn/)
 - [VPN для Mac](https://kochurin.github.io/vpn-dlya-mac/)
 - [VPN для Apple Music и YouTube Music](https://kochurin.github.io/music-vpn/)
+- [VPN на пробу](https://kochurin.github.io/vpn-na-probu/)
 - [VPN для Notion, Figma, Canva](https://kochurin.github.io/notion-figma-canva-vpn/)
 - [VPN для Perplexity и Grok](https://kochurin.github.io/perplexity-grok-vpn/)
 - [Пробный VPN](https://kochurin.github.io/probnyi-vpn/)
