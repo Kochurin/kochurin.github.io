@@ -14,6 +14,7 @@
 - [VPN для телевизора](https://kochurin.github.io/smart-tv-vpn/)
 - [VPN для Midjourney, Runway, ElevenLabs](https://kochurin.github.io/midjourney-runway-elevenlabs-vpn/)
 - [VPN для Android](https://kochurin.github.io/vpn-dlya-android/)
+- [VPN бесплатно](https://kochurin.github.io/vpn-besplatno-3-dnya/)
 - [VPN для Brawl Stars](https://kochurin.github.io/brawlstars-vpn/)
 - [VPN для Claude](https://kochurin.github.io/claude-vpn/)
 - [VPN для Facebook](https://kochurin.github.io/facebook-vpn/)
