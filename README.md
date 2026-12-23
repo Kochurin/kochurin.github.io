@@ -29,6 +29,7 @@
 - [VPN для Hiddify](https://kochurin.github.io/vpn-dlya-hiddify/)
 - [VPN для INCY](https://kochurin.github.io/vpn-dlya-incy/)
 - [VPN для iPhone](https://kochurin.github.io/vpn-dlya-iphone/)
+- [VPN для Karing](https://kochurin.github.io/vpn-dlya-karing/)
 - [VPN для Koala Clash](https://kochurin.github.io/vpn-dlya-koala/)
 - [Купить VPN](https://kochurin.github.io/kupit-vpn/)
 - [VPN для LinkedIn](https://kochurin.github.io/linkedin-vpn/)
