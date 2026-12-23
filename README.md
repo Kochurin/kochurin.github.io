@@ -16,6 +16,7 @@
 - [VPN для Android](https://kochurin.github.io/vpn-dlya-android/)
 - [VPN бесплатно](https://kochurin.github.io/vpn-besplatno-3-dnya/)
 - [Бесплатный VPN](https://kochurin.github.io/besplatnyi-vpn/)
+- [VPN бот с пробным периодом](https://kochurin.github.io/vpn-bot-probnyi-period/)
 - [VPN для Brawl Stars](https://kochurin.github.io/brawlstars-vpn/)
 - [VPN для Claude](https://kochurin.github.io/claude-vpn/)
 - [VPN для Facebook](https://kochurin.github.io/facebook-vpn/)
