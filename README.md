@@ -20,6 +20,7 @@
 - [VPN для Claude](https://kochurin.github.io/claude-vpn/)
 - [VPN для Facebook](https://kochurin.github.io/facebook-vpn/)
 - [VPN для FaceTime](https://kochurin.github.io/facetime-vpn/)
+- [Free VPN](https://kochurin.github.io/free-vpn-3-dnya/)
 - [VPN для игр](https://kochurin.github.io/vpn-dlya-igr/)
 - [VPN для Gemini](https://kochurin.github.io/gemini-vpn/)
 - [VPN для iPhone](https://kochurin.github.io/vpn-dlya-iphone/)
