@@ -28,6 +28,7 @@
 - [VPN для Happ](https://kochurin.github.io/vpn-dlya-happ/)
 - [VPN для INCY](https://kochurin.github.io/vpn-dlya-incy/)
 - [VPN для iPhone](https://kochurin.github.io/vpn-dlya-iphone/)
+- [VPN для Koala Clash](https://kochurin.github.io/vpn-dlya-koala/)
 - [Купить VPN](https://kochurin.github.io/kupit-vpn/)
 - [VPN для LinkedIn](https://kochurin.github.io/linkedin-vpn/)
 - [VPN для Mac](https://kochurin.github.io/vpn-dlya-mac/)
