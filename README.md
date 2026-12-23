@@ -33,6 +33,7 @@
 - [VPN для Apple Music и YouTube Music](https://kochurin.github.io/music-vpn/)
 - [VPN на пробу](https://kochurin.github.io/vpn-na-probu/)
 - [VPN для Notion, Figma, Canva](https://kochurin.github.io/notion-figma-canva-vpn/)
+- [VPN для ПК](https://kochurin.github.io/vpn-dlya-pk/)
 - [VPN для Perplexity и Grok](https://kochurin.github.io/perplexity-grok-vpn/)
 - [Пробный VPN](https://kochurin.github.io/probnyi-vpn/)
 - [VPN для роутера](https://kochurin.github.io/vpn-dlya-routera/)
