@@ -28,6 +28,7 @@
 - [VPN для Apple Music и YouTube Music](https://kochurin.github.io/music-vpn/)
 - [VPN для Notion, Figma, Canva](https://kochurin.github.io/notion-figma-canva-vpn/)
 - [VPN для Perplexity и Grok](https://kochurin.github.io/perplexity-grok-vpn/)
+- [Пробный VPN](https://kochurin.github.io/probnyi-vpn/)
 - [VPN для роутера](https://kochurin.github.io/vpn-dlya-routera/)
 - [VPN для Signal](https://kochurin.github.io/signal-vpn/)
 - [VPN для Miro, Trello, Slack](https://kochurin.github.io/miro-trello-slack-vpn/)
