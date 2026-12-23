@@ -37,6 +37,7 @@
 - [Купить VPN](https://kochurin.github.io/kupit-vpn/)
 - [VPN для LinkedIn](https://kochurin.github.io/linkedin-vpn/)
 - [VPN для Mac](https://kochurin.github.io/vpn-dlya-mac/)
+- [VPN для мобильной сети](https://kochurin.github.io/vpn-dlya-mobilnogo-interneta/)
 - [VPN для Apple Music и YouTube Music](https://kochurin.github.io/music-vpn/)
 - [VPN на пробу](https://kochurin.github.io/vpn-na-probu/)
 - [VPN не работает](https://kochurin.github.io/vpn-ne-rabotaet/)
