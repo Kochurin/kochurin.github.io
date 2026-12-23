@@ -52,6 +52,7 @@
 - [VPN для Throne](https://kochurin.github.io/vpn-dlya-throne/)
 - [VPN на 3 дня](https://kochurin.github.io/vpn-3-dnya/)
 - [VPN для Twitch](https://kochurin.github.io/twitch-vpn/)
+- [VPN для v2RayTun](https://kochurin.github.io/vpn-dlya-v2raytun/)
 - [VPN для Viber](https://kochurin.github.io/viber-vpn/)
 - [VPN для vpn4tv](https://kochurin.github.io/vpn-dlya-vpn4tv/)
 - [VPN для Windows](https://kochurin.github.io/vpn-dlya-windows/)
