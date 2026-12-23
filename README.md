@@ -17,6 +17,7 @@
 - [VPN бесплатно](https://kochurin.github.io/vpn-besplatno-3-dnya/)
 - [Бесплатный VPN](https://kochurin.github.io/besplatnyi-vpn/)
 - [Самый лучший VPN](https://kochurin.github.io/samyy-luchshiy-vpn/)
+- [Безлимитный VPN](https://kochurin.github.io/bezlimitnyy-vpn/)
 - [VPN бот с пробным периодом](https://kochurin.github.io/vpn-bot-probnyi-period/)
 - [VPN для Brawl Stars](https://kochurin.github.io/brawlstars-vpn/)
 - [Проверить VPN](https://kochurin.github.io/proverit-vpn/)
