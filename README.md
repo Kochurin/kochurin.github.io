@@ -37,6 +37,7 @@
 - [VPN для Perplexity и Grok](https://kochurin.github.io/perplexity-grok-vpn/)
 - [Пробный VPN](https://kochurin.github.io/probnyi-vpn/)
 - [VPN для роутера](https://kochurin.github.io/vpn-dlya-routera/)
+- [VPN для Shadowrocket](https://kochurin.github.io/vpn-dlya-shadowrocket/)
 - [VPN для Signal](https://kochurin.github.io/signal-vpn/)
 - [VPN для Miro, Trello, Slack](https://kochurin.github.io/miro-trello-slack-vpn/)
 - [VPN для Snapchat](https://kochurin.github.io/snapchat-vpn/)
