@@ -26,6 +26,7 @@
 - [VPN для игр](https://kochurin.github.io/vpn-dlya-igr/)
 - [VPN для Gemini](https://kochurin.github.io/gemini-vpn/)
 - [VPN для Happ](https://kochurin.github.io/vpn-dlya-happ/)
+- [VPN для Hiddify](https://kochurin.github.io/vpn-dlya-hiddify/)
 - [VPN для INCY](https://kochurin.github.io/vpn-dlya-incy/)
 - [VPN для iPhone](https://kochurin.github.io/vpn-dlya-iphone/)
 - [VPN для Koala Clash](https://kochurin.github.io/vpn-dlya-koala/)
