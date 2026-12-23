@@ -27,6 +27,7 @@
 - [VPN для Happ](https://kochurin.github.io/vpn-dlya-happ/)
 - [VPN для INCY](https://kochurin.github.io/vpn-dlya-incy/)
 - [VPN для iPhone](https://kochurin.github.io/vpn-dlya-iphone/)
+- [Купить VPN](https://kochurin.github.io/kupit-vpn/)
 - [VPN для LinkedIn](https://kochurin.github.io/linkedin-vpn/)
 - [VPN для Mac](https://kochurin.github.io/vpn-dlya-mac/)
 - [VPN для Apple Music и YouTube Music](https://kochurin.github.io/music-vpn/)
