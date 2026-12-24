@@ -74,6 +74,7 @@
 - [VPN для v2RayTun](https://kochurin.github.io/vpn-dlya-v2raytun/)
 - [VPN для Viber](https://kochurin.github.io/viber-vpn/)
 - [VPN для vpn4tv](https://kochurin.github.io/vpn-dlya-vpn4tv/)
+- [Ключ для VPN](https://kochurin.github.io/klyuch-dlya-vpn/)
 - [VPN для Wi-Fi](https://kochurin.github.io/vpn-dlya-wifi/)
 - [VPN для Windows](https://kochurin.github.io/vpn-dlya-windows/)
 - [VPN для X (Twitter)](https://kochurin.github.io/x-twitter-vpn/)
