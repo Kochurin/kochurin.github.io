@@ -35,6 +35,7 @@
 - [Ключ для Happ](https://kochurin.github.io/klyuch-dlya-happ/)
 - [VPN для Hiddify](https://kochurin.github.io/vpn-dlya-hiddify/)
 - [VPN для INCY](https://kochurin.github.io/vpn-dlya-incy/)
+- [Ключ для INCY](https://kochurin.github.io/klyuch-dlya-incy/)
 - [VPN для iPhone](https://kochurin.github.io/vpn-dlya-iphone/)
 - [VPN для Karing](https://kochurin.github.io/vpn-dlya-karing/)
 - [VPN для Koala Clash](https://kochurin.github.io/vpn-dlya-koala/)
