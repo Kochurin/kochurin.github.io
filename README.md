@@ -22,6 +22,7 @@
 - [VPN бот с пробным периодом](https://kochurin.github.io/vpn-bot-probnyi-period/)
 - [VPN для Brawl Stars](https://kochurin.github.io/brawlstars-vpn/)
 - [Проверить VPN](https://kochurin.github.io/proverit-vpn/)
+- [VPN для Clash Royale](https://kochurin.github.io/vpn-dlya-clash-royale/)
 - [VPN для Claude](https://kochurin.github.io/claude-vpn/)
 - [Дешёвый VPN](https://kochurin.github.io/deshevyy-vpn/)
 - [VPN для Facebook](https://kochurin.github.io/facebook-vpn/)
