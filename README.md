@@ -57,6 +57,7 @@
 - [Простой VPN](https://kochurin.github.io/prostoy-vpn/)
 - [VPN для PS5](https://kochurin.github.io/vpn-dlya-ps5/)
 - [VPN для роутера](https://kochurin.github.io/vpn-dlya-routera/)
+- [VPN для России](https://kochurin.github.io/vpn-dlya-rossii/)
 - [VPN на всю семью](https://kochurin.github.io/vpn-na-semyu/)
 - [VPN для Shadowrocket](https://kochurin.github.io/vpn-dlya-shadowrocket/)
 - [VPN для Signal](https://kochurin.github.io/signal-vpn/)
