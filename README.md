@@ -49,6 +49,7 @@
 - [VPN для Koala Clash](https://kochurin.github.io/vpn-dlya-koala/)
 - [Купить VPN](https://kochurin.github.io/kupit-vpn/)
 - [VPN для LinkedIn](https://kochurin.github.io/linkedin-vpn/)
+- [VPN для Linux](https://kochurin.github.io/vpn-dlya-linux/)
 - [VPN для Mac](https://kochurin.github.io/vpn-dlya-mac/)
 - [VPN для мобильной сети](https://kochurin.github.io/vpn-dlya-mobilnogo-interneta/)
 - [VPN для Apple Music и YouTube Music](https://kochurin.github.io/music-vpn/)
