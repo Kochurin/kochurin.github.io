@@ -23,6 +23,7 @@
 - [Безлимитный VPN](https://kochurin.github.io/bezlimitnyy-vpn/)
 - [VPN бот с пробным периодом](https://kochurin.github.io/vpn-bot-probnyi-period/)
 - [VPN для Brawl Stars](https://kochurin.github.io/brawlstars-vpn/)
+- [ChatGPT не работает](https://kochurin.github.io/chatgpt-ne-rabotaet/)
 - [Проверить VPN](https://kochurin.github.io/proverit-vpn/)
 - [VPN для Clash of Clans](https://kochurin.github.io/vpn-dlya-clash-of-clans/)
 - [VPN для Clash Royale](https://kochurin.github.io/vpn-dlya-clash-royale/)
