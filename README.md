@@ -34,6 +34,7 @@
 - [VPN для Happ](https://kochurin.github.io/vpn-dlya-happ/)
 - [Happ не работает](https://kochurin.github.io/happ-ne-rabotaet/)
 - [Ключ для Happ](https://kochurin.github.io/klyuch-dlya-happ/)
+- [Happ на телевизоре](https://kochurin.github.io/happ-na-televizore/)
 - [VPN для Hiddify](https://kochurin.github.io/vpn-dlya-hiddify/)
 - [VPN для INCY](https://kochurin.github.io/vpn-dlya-incy/)
 - [Ключ для INCY](https://kochurin.github.io/klyuch-dlya-incy/)
