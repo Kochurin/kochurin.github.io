@@ -15,6 +15,7 @@
 - [VPN для Midjourney, Runway, ElevenLabs](https://kochurin.github.io/midjourney-runway-elevenlabs-vpn/)
 - [VPN на все устройства](https://kochurin.github.io/vpn-na-vse-ustroystva/)
 - [VPN для Android](https://kochurin.github.io/vpn-dlya-android/)
+- [VPN для Apex и DBD](https://kochurin.github.io/vpn-dlya-apex-i-dbd/)
 - [VPN бесплатно](https://kochurin.github.io/vpn-besplatno-3-dnya/)
 - [Бесплатный VPN](https://kochurin.github.io/besplatnyi-vpn/)
 - [Самый лучший VPN](https://kochurin.github.io/samyy-luchshiy-vpn/)
