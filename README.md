@@ -28,6 +28,7 @@
 - [VPN для FaceTime](https://kochurin.github.io/facetime-vpn/)
 - [Самый быстрый VPN](https://kochurin.github.io/samyy-bystryy-vpn/)
 - [VPN для FlClash](https://kochurin.github.io/vpn-dlya-flclash/)
+- [VPN для Fortnite](https://kochurin.github.io/vpn-dlya-fortnite/)
 - [Free VPN](https://kochurin.github.io/free-vpn-3-dnya/)
 - [VPN для игр](https://kochurin.github.io/vpn-dlya-igr/)
 - [VPN для Gemini](https://kochurin.github.io/gemini-vpn/)
