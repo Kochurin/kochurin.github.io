@@ -32,6 +32,7 @@
 - [VPN для игр](https://kochurin.github.io/vpn-dlya-igr/)
 - [VPN для Gemini](https://kochurin.github.io/gemini-vpn/)
 - [VPN для Happ](https://kochurin.github.io/vpn-dlya-happ/)
+- [Happ не работает](https://kochurin.github.io/happ-ne-rabotaet/)
 - [Ключ для Happ](https://kochurin.github.io/klyuch-dlya-happ/)
 - [VPN для Hiddify](https://kochurin.github.io/vpn-dlya-hiddify/)
 - [VPN для INCY](https://kochurin.github.io/vpn-dlya-incy/)
