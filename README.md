@@ -73,6 +73,7 @@
 - [VPN для Spotify](https://kochurin.github.io/spotify-vpn/)
 - [VPN для Standoff 2](https://kochurin.github.io/vpn-dlya-standoff/)
 - [VPN для Stash](https://kochurin.github.io/vpn-dlya-stash/)
+- [VPN для Steam](https://kochurin.github.io/vpn-dlya-steam/)
 - [VPN для App Store и Google Play](https://kochurin.github.io/appstore-googleplay-vpn/)
 - [VPN для Netflix, Disney+, HBO Max](https://kochurin.github.io/streaming-vpn/)
 - [VPN для Throne](https://kochurin.github.io/vpn-dlya-throne/)
