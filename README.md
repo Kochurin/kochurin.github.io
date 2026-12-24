@@ -38,6 +38,7 @@
 - [Free VPN](https://kochurin.github.io/free-vpn-3-dnya/)
 - [VPN для игр](https://kochurin.github.io/vpn-dlya-igr/)
 - [VPN для Gemini](https://kochurin.github.io/gemini-vpn/)
+- [Gemini не работает](https://kochurin.github.io/gemini-ne-rabotaet/)
 - [VPN для GitHub](https://kochurin.github.io/vpn-dlya-github-i-python/)
 - [VPN для Happ](https://kochurin.github.io/vpn-dlya-happ/)
 - [Happ не работает](https://kochurin.github.io/happ-ne-rabotaet/)
