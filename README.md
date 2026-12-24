@@ -29,6 +29,8 @@
 - [VPN для Clash of Clans](https://kochurin.github.io/vpn-dlya-clash-of-clans/)
 - [VPN для Clash Royale](https://kochurin.github.io/vpn-dlya-clash-royale/)
 - [VPN для Claude](https://kochurin.github.io/claude-vpn/)
+- [Claude не работает](https://kochurin.github.io/claude-ne-rabotaet/)
+- [Claude в России](https://kochurin.github.io/claude-v-rossii/)
 - [Дешёвый VPN](https://kochurin.github.io/deshevyy-vpn/)
 - [VPN для Facebook](https://kochurin.github.io/facebook-vpn/)
 - [VPN для FaceTime](https://kochurin.github.io/facetime-vpn/)
