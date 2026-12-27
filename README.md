@@ -70,6 +70,7 @@
 - [VPN для LinkedIn](https://kochurin.github.io/linkedin-vpn/)
 - [VPN для Linux](https://kochurin.github.io/vpn-dlya-linux/)
 - [VPN для Mac](https://kochurin.github.io/vpn-dlya-mac/)
+- [VPN для Medium](https://kochurin.github.io/medium-vpn/)
 - [VPN для Messenger](https://kochurin.github.io/messenger-vpn/)
 - [Midjourney не работает](https://kochurin.github.io/midjourney-ne-rabotaet/)
 - [Midjourney в России](https://kochurin.github.io/midjourney-v-rossii/)
