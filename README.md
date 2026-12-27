@@ -69,6 +69,7 @@
 - [VPN на пробу](https://kochurin.github.io/vpn-na-probu/)
 - [VPN для Netflix](https://kochurin.github.io/netflix-vpn/)
 - [VPN не работает](https://kochurin.github.io/vpn-ne-rabotaet/)
+- [VPN для Nintendo Switch](https://kochurin.github.io/nintendo-vpn/)
 - [VPN для Notion, Figma, Canva](https://kochurin.github.io/notion-figma-canva-vpn/)
 - [Обход белых списков](https://kochurin.github.io/obhod-belyh-spiskov/)
 - [Ключ для Throne и FlClash](https://kochurin.github.io/klyuchi-throne-flclash/)
