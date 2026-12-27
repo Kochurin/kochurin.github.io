@@ -79,6 +79,7 @@
 - [VPN для Leonardo AI](https://kochurin.github.io/leonardo-vpn/)
 - [VPN для LinkedIn](https://kochurin.github.io/linkedin-vpn/)
 - [VPN для Linux](https://kochurin.github.io/vpn-dlya-linux/)
+- [VPN для Luma Dream Machine](https://kochurin.github.io/lumaai-vpn/)
 - [VPN для Mac](https://kochurin.github.io/vpn-dlya-mac/)
 - [VPN для Medium](https://kochurin.github.io/medium-vpn/)
 - [VPN для Messenger](https://kochurin.github.io/messenger-vpn/)
