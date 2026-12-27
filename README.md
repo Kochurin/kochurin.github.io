@@ -100,6 +100,7 @@
 - [VPN для Perplexity и Grok](https://kochurin.github.io/perplexity-grok-vpn/)
 - [Perplexity не работает](https://kochurin.github.io/perplexity-ne-rabotaet/)
 - [Perplexity в России](https://kochurin.github.io/perplexity-v-rossii/)
+- [VPN для Pika](https://kochurin.github.io/pika-vpn/)
 - [VPN для Pinterest](https://kochurin.github.io/pinterest-vpn/)
 - [VPN для Prime Video](https://kochurin.github.io/primevideo-vpn/)
 - [VPN для Prizrak-Box](https://kochurin.github.io/vpn-dlya-prizrak/)
