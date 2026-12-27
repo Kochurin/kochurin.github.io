@@ -49,6 +49,7 @@
 - [VPN для Facebook](https://kochurin.github.io/facebook-vpn/)
 - [VPN для FaceTime](https://kochurin.github.io/facetime-vpn/)
 - [Самый быстрый VPN](https://kochurin.github.io/samyy-bystryy-vpn/)
+- [VPN для Adobe Firefly](https://kochurin.github.io/firefly-vpn/)
 - [VPN для FlClash](https://kochurin.github.io/vpn-dlya-flclash/)
 - [VPN для Google Flow](https://kochurin.github.io/flow-vpn/)
 - [VPN для Fortnite](https://kochurin.github.io/vpn-dlya-fortnite/)
