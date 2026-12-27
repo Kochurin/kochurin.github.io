@@ -67,6 +67,7 @@
 - [VPN для мобильной сети](https://kochurin.github.io/vpn-dlya-mobilnogo-interneta/)
 - [VPN для Apple Music и YouTube Music](https://kochurin.github.io/music-vpn/)
 - [VPN на пробу](https://kochurin.github.io/vpn-na-probu/)
+- [VPN для Netflix](https://kochurin.github.io/netflix-vpn/)
 - [VPN не работает](https://kochurin.github.io/vpn-ne-rabotaet/)
 - [VPN для Notion, Figma, Canva](https://kochurin.github.io/notion-figma-canva-vpn/)
 - [Обход белых списков](https://kochurin.github.io/obhod-belyh-spiskov/)
