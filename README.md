@@ -86,6 +86,7 @@
 - [VPN для Miro, Trello, Slack](https://kochurin.github.io/miro-trello-slack-vpn/)
 - [VPN для Snapchat](https://kochurin.github.io/snapchat-vpn/)
 - [VPN для SoundCloud](https://kochurin.github.io/soundcloud-vpn/)
+- [VPN для Speedtest](https://kochurin.github.io/speedtest-vpn/)
 - [VPN для Spotify](https://kochurin.github.io/spotify-vpn/)
 - [VPN для Standoff 2](https://kochurin.github.io/vpn-dlya-standoff/)
 - [VPN для Stash](https://kochurin.github.io/vpn-dlya-stash/)
