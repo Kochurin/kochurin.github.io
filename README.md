@@ -82,6 +82,7 @@
 - [Пробный VPN](https://kochurin.github.io/probnyi-vpn/)
 - [Простой VPN](https://kochurin.github.io/prostoy-vpn/)
 - [VPN для PS5](https://kochurin.github.io/vpn-dlya-ps5/)
+- [VPN для PUBG](https://kochurin.github.io/pubg-vpn/)
 - [VPN для роутера](https://kochurin.github.io/vpn-dlya-routera/)
 - [VPN для России](https://kochurin.github.io/vpn-dlya-rossii/)
 - [VPN на всю семью](https://kochurin.github.io/vpn-na-semyu/)
