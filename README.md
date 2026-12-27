@@ -78,6 +78,7 @@
 - [VPN для Mac](https://kochurin.github.io/vpn-dlya-mac/)
 - [VPN для Medium](https://kochurin.github.io/medium-vpn/)
 - [VPN для Messenger](https://kochurin.github.io/messenger-vpn/)
+- [VPN для Meta AI](https://kochurin.github.io/metaai-vpn/)
 - [Midjourney не работает](https://kochurin.github.io/midjourney-ne-rabotaet/)
 - [Midjourney в России](https://kochurin.github.io/midjourney-v-rossii/)
 - [VPN для Minecraft](https://kochurin.github.io/minecraft-vpn/)
