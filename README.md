@@ -18,6 +18,7 @@
 - [VPN для Apex и DBD](https://kochurin.github.io/vpn-dlya-apex-i-dbd/)
 - [Ключ для v2RayTun и Shadowrocket](https://kochurin.github.io/klyuchi-v2raytun-shadowrocket/)
 - [Банк и VPN](https://kochurin.github.io/bank-ne-otkryvaetsya-s-vpn/)
+- [VPN для BBC iPlayer](https://kochurin.github.io/bbciplayer-vpn/)
 - [VPN бесплатно](https://kochurin.github.io/vpn-besplatno-3-dnya/)
 - [Бесплатный VPN](https://kochurin.github.io/besplatnyi-vpn/)
 - [Самый лучший VPN](https://kochurin.github.io/samyy-luchshiy-vpn/)
