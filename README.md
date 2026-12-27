@@ -73,6 +73,7 @@
 - [VPN для Karing](https://kochurin.github.io/vpn-dlya-karing/)
 - [VPN для Koala Clash](https://kochurin.github.io/vpn-dlya-koala/)
 - [Купить VPN](https://kochurin.github.io/kupit-vpn/)
+- [VPN для Leonardo AI](https://kochurin.github.io/leonardo-vpn/)
 - [VPN для LinkedIn](https://kochurin.github.io/linkedin-vpn/)
 - [VPN для Linux](https://kochurin.github.io/vpn-dlya-linux/)
 - [VPN для Mac](https://kochurin.github.io/vpn-dlya-mac/)
