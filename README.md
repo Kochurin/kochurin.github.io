@@ -40,6 +40,7 @@
 - [Claude не работает](https://kochurin.github.io/claude-ne-rabotaet/)
 - [Claude в России](https://kochurin.github.io/claude-v-rossii/)
 - [VPN для Microsoft Copilot](https://kochurin.github.io/copilot-vpn/)
+- [VPN для Creative Market](https://kochurin.github.io/creativemarket-vpn/)
 - [VPN для Crunchyroll](https://kochurin.github.io/crunchyroll-vpn/)
 - [VPN для CS2](https://kochurin.github.io/cs2-vpn/)
 - [VPN для Cursor](https://kochurin.github.io/cursor-vpn/)
