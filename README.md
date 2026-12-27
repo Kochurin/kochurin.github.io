@@ -59,6 +59,7 @@
 - [Gemini не работает](https://kochurin.github.io/gemini-ne-rabotaet/)
 - [Gemini в России](https://kochurin.github.io/gemini-v-rossii/)
 - [VPN для GitHub](https://kochurin.github.io/vpn-dlya-github-i-python/)
+- [VPN для Google Labs](https://kochurin.github.io/googlelabs-vpn/)
 - [Grok не работает](https://kochurin.github.io/grok-ne-rabotaet/)
 - [Grok в России](https://kochurin.github.io/grok-v-rossii/)
 - [VPN для Happ](https://kochurin.github.io/vpn-dlya-happ/)
