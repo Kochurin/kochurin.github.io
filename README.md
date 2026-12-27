@@ -78,6 +78,7 @@
 - [VPN для Nintendo Switch](https://kochurin.github.io/nintendo-vpn/)
 - [VPN для Notion, Figma, Canva](https://kochurin.github.io/notion-figma-canva-vpn/)
 - [Обход белых списков](https://kochurin.github.io/obhod-belyh-spiskov/)
+- [VPN для Patreon](https://kochurin.github.io/patreon-vpn/)
 - [Ключ для Throne и FlClash](https://kochurin.github.io/klyuchi-throne-flclash/)
 - [VPN для ПК](https://kochurin.github.io/vpn-dlya-pk/)
 - [VPN для Perplexity и Grok](https://kochurin.github.io/perplexity-grok-vpn/)
