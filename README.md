@@ -92,6 +92,7 @@
 - [Perplexity не работает](https://kochurin.github.io/perplexity-ne-rabotaet/)
 - [Perplexity в России](https://kochurin.github.io/perplexity-v-rossii/)
 - [VPN для Pinterest](https://kochurin.github.io/pinterest-vpn/)
+- [VPN для Prime Video](https://kochurin.github.io/primevideo-vpn/)
 - [VPN для Prizrak-Box](https://kochurin.github.io/vpn-dlya-prizrak/)
 - [Пробный VPN](https://kochurin.github.io/probnyi-vpn/)
 - [Простой VPN](https://kochurin.github.io/prostoy-vpn/)
