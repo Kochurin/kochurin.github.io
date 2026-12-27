@@ -37,6 +37,7 @@
 - [VPN для Microsoft Copilot](https://kochurin.github.io/copilot-vpn/)
 - [VPN для CS2](https://kochurin.github.io/cs2-vpn/)
 - [VPN для Cursor](https://kochurin.github.io/cursor-vpn/)
+- [VPN для DeepL](https://kochurin.github.io/deepl-vpn/)
 - [Дешёвый VPN](https://kochurin.github.io/deshevyy-vpn/)
 - [VPN для Dota 2](https://kochurin.github.io/dota2-vpn/)
 - [VPN для Epic Games](https://kochurin.github.io/epicgames-vpn/)
