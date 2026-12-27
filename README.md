@@ -120,6 +120,7 @@
 - [VPN для России](https://kochurin.github.io/vpn-dlya-rossii/)
 - [VPN на всю семью](https://kochurin.github.io/vpn-na-semyu/)
 - [VPN для Shadowrocket](https://kochurin.github.io/vpn-dlya-shadowrocket/)
+- [VPN для Shutterstock](https://kochurin.github.io/shutterstock-vpn/)
 - [VPN для Signal](https://kochurin.github.io/signal-vpn/)
 - [VPN для Miro, Trello, Slack](https://kochurin.github.io/miro-trello-slack-vpn/)
 - [VPN для Snapchat](https://kochurin.github.io/snapchat-vpn/)
