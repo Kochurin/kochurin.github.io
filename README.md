@@ -35,6 +35,7 @@
 - [Claude в России](https://kochurin.github.io/claude-v-rossii/)
 - [VPN для CS2](https://kochurin.github.io/cs2-vpn/)
 - [Дешёвый VPN](https://kochurin.github.io/deshevyy-vpn/)
+- [VPN для Dota 2](https://kochurin.github.io/dota2-vpn/)
 - [VPN для Facebook](https://kochurin.github.io/facebook-vpn/)
 - [VPN для FaceTime](https://kochurin.github.io/facetime-vpn/)
 - [Самый быстрый VPN](https://kochurin.github.io/samyy-bystryy-vpn/)
