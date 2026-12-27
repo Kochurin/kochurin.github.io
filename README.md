@@ -24,6 +24,7 @@
 - [Безлимитный VPN](https://kochurin.github.io/bezlimitnyy-vpn/)
 - [VPN бот с пробным периодом](https://kochurin.github.io/vpn-bot-probnyi-period/)
 - [VPN для Brawl Stars](https://kochurin.github.io/brawlstars-vpn/)
+- [VPN для Bumble](https://kochurin.github.io/bumble-vpn/)
 - [VPN для Character.AI](https://kochurin.github.io/characterai-vpn/)
 - [ChatGPT не работает](https://kochurin.github.io/chatgpt-ne-rabotaet/)
 - [ChatGPT в России](https://kochurin.github.io/chatgpt-v-rossii/)
