@@ -106,3 +106,4 @@
 - [VPN для Википедии](https://kochurin.github.io/wikipedia-vpn/)
 - [VPN для Windows](https://kochurin.github.io/vpn-dlya-windows/)
 - [VPN для X (Twitter)](https://kochurin.github.io/x-twitter-vpn/)
+- [VPN для Xbox](https://kochurin.github.io/xbox-vpn/)
