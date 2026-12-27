@@ -130,6 +130,7 @@
 - [VPN для Tinder](https://kochurin.github.io/tinder-vpn/)
 - [VPN на 3 дня](https://kochurin.github.io/vpn-3-dnya/)
 - [VPN для Twitch](https://kochurin.github.io/twitch-vpn/)
+- [VPN для Udio](https://kochurin.github.io/udio-vpn/)
 - [VPN для v2RayTun](https://kochurin.github.io/vpn-dlya-v2raytun/)
 - [VPN для Viber](https://kochurin.github.io/viber-vpn/)
 - [VPN для Vimeo](https://kochurin.github.io/vimeo-vpn/)
