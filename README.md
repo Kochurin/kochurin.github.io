@@ -69,6 +69,7 @@
 - [VPN для LinkedIn](https://kochurin.github.io/linkedin-vpn/)
 - [VPN для Linux](https://kochurin.github.io/vpn-dlya-linux/)
 - [VPN для Mac](https://kochurin.github.io/vpn-dlya-mac/)
+- [VPN для Messenger](https://kochurin.github.io/messenger-vpn/)
 - [Midjourney не работает](https://kochurin.github.io/midjourney-ne-rabotaet/)
 - [Midjourney в России](https://kochurin.github.io/midjourney-v-rossii/)
 - [VPN для Minecraft](https://kochurin.github.io/minecraft-vpn/)
