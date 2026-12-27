@@ -112,6 +112,7 @@
 - [VPN для Proton Mail](https://kochurin.github.io/protonmail-vpn/)
 - [VPN для PS5](https://kochurin.github.io/vpn-dlya-ps5/)
 - [VPN для PUBG](https://kochurin.github.io/pubg-vpn/)
+- [VPN для Replit](https://kochurin.github.io/replit-vpn/)
 - [VPN для роутера](https://kochurin.github.io/vpn-dlya-routera/)
 - [VPN для России](https://kochurin.github.io/vpn-dlya-rossii/)
 - [VPN на всю семью](https://kochurin.github.io/vpn-na-semyu/)
