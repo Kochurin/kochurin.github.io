@@ -101,6 +101,7 @@
 - [VPN для Steam](https://kochurin.github.io/vpn-dlya-steam/)
 - [VPN для App Store и Google Play](https://kochurin.github.io/appstore-googleplay-vpn/)
 - [VPN для Netflix, Disney+, HBO Max](https://kochurin.github.io/streaming-vpn/)
+- [VPN для Suno](https://kochurin.github.io/suno-vpn/)
 - [VPN для Throne](https://kochurin.github.io/vpn-dlya-throne/)
 - [VPN на 3 дня](https://kochurin.github.io/vpn-3-dnya/)
 - [VPN для Twitch](https://kochurin.github.io/twitch-vpn/)
