@@ -126,6 +126,7 @@
 - [VPN для Twitch](https://kochurin.github.io/twitch-vpn/)
 - [VPN для v2RayTun](https://kochurin.github.io/vpn-dlya-v2raytun/)
 - [VPN для Viber](https://kochurin.github.io/viber-vpn/)
+- [VPN для Vimeo](https://kochurin.github.io/vimeo-vpn/)
 - [VPN для vpn4tv](https://kochurin.github.io/vpn-dlya-vpn4tv/)
 - [Ключ для VPN](https://kochurin.github.io/klyuch-dlya-vpn/)
 - [VPN для Wattpad](https://kochurin.github.io/wattpad-vpn/)
