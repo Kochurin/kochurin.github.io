@@ -93,6 +93,7 @@
 - [VPN для Prizrak-Box](https://kochurin.github.io/vpn-dlya-prizrak/)
 - [Пробный VPN](https://kochurin.github.io/probnyi-vpn/)
 - [Простой VPN](https://kochurin.github.io/prostoy-vpn/)
+- [VPN для Proton Mail](https://kochurin.github.io/protonmail-vpn/)
 - [VPN для PS5](https://kochurin.github.io/vpn-dlya-ps5/)
 - [VPN для PUBG](https://kochurin.github.io/pubg-vpn/)
 - [VPN для роутера](https://kochurin.github.io/vpn-dlya-routera/)
