@@ -87,6 +87,7 @@
 - [VPN для Netflix](https://kochurin.github.io/netflix-vpn/)
 - [VPN не работает](https://kochurin.github.io/vpn-ne-rabotaet/)
 - [VPN для Nintendo Switch](https://kochurin.github.io/nintendo-vpn/)
+- [VPN для NotebookLM](https://kochurin.github.io/notebooklm-vpn/)
 - [VPN для Notion, Figma, Canva](https://kochurin.github.io/notion-figma-canva-vpn/)
 - [Обход белых списков](https://kochurin.github.io/obhod-belyh-spiskov/)
 - [VPN для Pandora](https://kochurin.github.io/pandora-vpn/)
