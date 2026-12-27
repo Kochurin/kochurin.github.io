@@ -12,6 +12,7 @@
 - [VPN для ChatGPT](https://kochurin.github.io/chatgpt-vpn/)
 - [VPN для Roblox](https://kochurin.github.io/roblox-vpn/)
 - [VPN для телевизора](https://kochurin.github.io/smart-tv-vpn/)
+- [VPN для Adobe Creative Cloud](https://kochurin.github.io/adobecc-vpn/)
 - [VPN для Midjourney, Runway, ElevenLabs](https://kochurin.github.io/midjourney-runway-elevenlabs-vpn/)
 - [VPN для Google AI Studio](https://kochurin.github.io/aistudio-vpn/)
 - [VPN на все устройства](https://kochurin.github.io/vpn-na-vse-ustroystva/)
