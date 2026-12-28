@@ -76,6 +76,7 @@
 - [VPN для Ideogram](https://kochurin.github.io/ideogram-vpn/)
 - [VPN для INCY](https://kochurin.github.io/vpn-dlya-incy/)
 - [Ключ для INCY](https://kochurin.github.io/klyuch-dlya-incy/)
+- [VPN для INCY](https://kochurin.github.io/podpiska-incy/)
 - [VPN для iPhone](https://kochurin.github.io/vpn-dlya-iphone/)
 - [VPN для Karing](https://kochurin.github.io/vpn-dlya-karing/)
 - [VPN для Koala Clash](https://kochurin.github.io/vpn-dlya-koala/)
