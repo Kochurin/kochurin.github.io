@@ -61,6 +61,7 @@
 - [VPN для игр](https://kochurin.github.io/vpn-dlya-igr/)
 - [VPN для Gemini](https://kochurin.github.io/gemini-vpn/)
 - [Gemini не работает](https://kochurin.github.io/gemini-ne-rabotaet/)
+- [VPN для Gemini](https://kochurin.github.io/gemini-na-telefone/)
 - [Gemini в России](https://kochurin.github.io/gemini-v-rossii/)
 - [VPN для GitHub](https://kochurin.github.io/vpn-dlya-github-i-python/)
 - [VPN для Google Labs](https://kochurin.github.io/googlelabs-vpn/)
