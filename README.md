@@ -70,6 +70,7 @@
 - [Happ не работает](https://kochurin.github.io/happ-ne-rabotaet/)
 - [Ключ для Happ и INCY](https://kochurin.github.io/klyuchi-happ-incy/)
 - [Ключ для Happ](https://kochurin.github.io/klyuch-dlya-happ/)
+- [VPN для Happ](https://kochurin.github.io/nastroyka-happ/)
 - [VPN для Happ](https://kochurin.github.io/podpiska-happ/)
 - [Happ на телевизоре](https://kochurin.github.io/happ-na-televizore/)
 - [VPN для Hiddify](https://kochurin.github.io/vpn-dlya-hiddify/)
