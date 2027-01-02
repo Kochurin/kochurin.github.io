@@ -101,6 +101,7 @@
 - [VPN для Minecraft](https://kochurin.github.io/minecraft-vpn/)
 - [VPN для мобильной сети](https://kochurin.github.io/vpn-dlya-mobilnogo-interneta/)
 - [VPN для Apple Music и YouTube Music](https://kochurin.github.io/music-vpn/)
+- [VPN для Nano Banana](https://kochurin.github.io/nano-banana-vpn/)
 - [VPN на пробу](https://kochurin.github.io/vpn-na-probu/)
 - [VPN для Netflix](https://kochurin.github.io/netflix-vpn/)
 - [VPN не работает](https://kochurin.github.io/vpn-ne-rabotaet/)
