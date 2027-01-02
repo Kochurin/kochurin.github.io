@@ -144,6 +144,7 @@
 - [VPN для Suno](https://kochurin.github.io/suno-vpn/)
 - [VPN для Threads](https://kochurin.github.io/threads-vpn/)
 - [VPN для Throne](https://kochurin.github.io/vpn-dlya-throne/)
+- [VPN для Throne](https://kochurin.github.io/klyuch-throne/)
 - [VPN для Tidal](https://kochurin.github.io/tidal-vpn/)
 - [VPN для Tinder](https://kochurin.github.io/tinder-vpn/)
 - [VPN на 3 дня](https://kochurin.github.io/vpn-3-dnya/)
