@@ -84,6 +84,7 @@
 - [VPN для INCY](https://kochurin.github.io/podpiska-incy/)
 - [VPN для iPhone](https://kochurin.github.io/vpn-dlya-iphone/)
 - [VPN для Karing](https://kochurin.github.io/vpn-dlya-karing/)
+- [VPN для Karing](https://kochurin.github.io/klyuch-karing/)
 - [VPN для Koala Clash](https://kochurin.github.io/vpn-dlya-koala/)
 - [Купить VPN](https://kochurin.github.io/kupit-vpn/)
 - [VPN для Leonardo AI](https://kochurin.github.io/leonardo-vpn/)
