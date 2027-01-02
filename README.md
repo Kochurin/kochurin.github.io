@@ -37,6 +37,7 @@
 - [VPN для Clash of Clans](https://kochurin.github.io/vpn-dlya-clash-of-clans/)
 - [VPN для Clash Royale](https://kochurin.github.io/vpn-dlya-clash-royale/)
 - [VPN для Claude](https://kochurin.github.io/claude-vpn/)
+- [VPN для Claude Code](https://kochurin.github.io/claude-code-vpn/)
 - [Claude не работает](https://kochurin.github.io/claude-ne-rabotaet/)
 - [Claude в России](https://kochurin.github.io/claude-v-rossii/)
 - [VPN для Microsoft Copilot](https://kochurin.github.io/copilot-vpn/)
