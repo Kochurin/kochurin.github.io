@@ -119,6 +119,7 @@
 - [VPN для Pinterest](https://kochurin.github.io/pinterest-vpn/)
 - [VPN для Prime Video](https://kochurin.github.io/primevideo-vpn/)
 - [VPN для Prizrak-Box](https://kochurin.github.io/vpn-dlya-prizrak/)
+- [VPN для Prizrak-Box](https://kochurin.github.io/podpiska-prizrak/)
 - [Пробный VPN](https://kochurin.github.io/probnyi-vpn/)
 - [Простой VPN](https://kochurin.github.io/prostoy-vpn/)
 - [VPN для Proton Mail](https://kochurin.github.io/protonmail-vpn/)
