@@ -163,3 +163,4 @@
 - [VPN для Windows](https://kochurin.github.io/vpn-dlya-windows/)
 - [VPN для X (Twitter)](https://kochurin.github.io/x-twitter-vpn/)
 - [VPN для Xbox](https://kochurin.github.io/xbox-vpn/)
+- [VPN для YouTube Music](https://kochurin.github.io/youtube-music-vpn/)
