@@ -58,6 +58,7 @@
 - [VPN для FlClash](https://kochurin.github.io/vpn-dlya-flclash/)
 - [VPN для Google Flow](https://kochurin.github.io/flow-vpn/)
 - [VPN для Fortnite](https://kochurin.github.io/vpn-dlya-fortnite/)
+- [Бесплатный VPN](https://kochurin.github.io/vpn-na-telefon/)
 - [Free VPN](https://kochurin.github.io/free-vpn-3-dnya/)
 - [VPN для игр](https://kochurin.github.io/vpn-dlya-igr/)
 - [VPN для Gemini](https://kochurin.github.io/gemini-vpn/)
